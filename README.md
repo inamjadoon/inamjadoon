@@ -27,7 +27,7 @@ I build machine-learning systems and the software around them: predictive models
 
 All projects, hackathons and experience: **[inamjadoon.github.io](https://inamjadoon.github.io)**
 
-### 🛠️ Stack
+### Stack
 
 **Languages:** Python · TypeScript · JavaScript · C/C++ · SQL · Verilog  
 **AI / ML:** scikit-learn · PyTorch · LightGBM · SHAP · OpenCV · LLM agents & tool calling · Google Earth Engine  
